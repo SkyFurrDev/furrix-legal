@@ -13,7 +13,8 @@ Furrix is a free social network for the furry community. It has no payments, sub
 
 ## 2. What data we process
 
-- **Account:** your email and your password, which is stored transformed and can't be read. If you sign in with Google, we receive your email, your Google identifier and, if Google sends them, your name and photo. We never see your Google password.
+- **Account:** when you sign in with Google we receive your email, your Google identifier and, if Google sends them, your name and photo. We never see your Google password, and Furrix has no passwords of its own.
+- **Passkey (optional):** if you turn it on to sign in with your fingerprint or another phone lock, we only store its public key and the technical data needed to recognise it. **Your fingerprint never leaves your phone** and we don't receive it.
 - **Sign-up:** display name, username and date of birth. The date is private and is only used to check that you are 18 or older.
 - **Profile (optional):** picture, bio, fursonas and anything else you want to add.
 - **Sensitive data (optional):** sexual orientation, relationship status, whether you're looking for a partner and 18+ information (whether you're open to sexual contact and your kinks). Sexual orientation and sex life are **special categories of data** (art. 9 GDPR). We only process them if you add them, by default **only you can see them** and you can delete them whenever you want.

@@ -18,6 +18,7 @@ Al crear una cuenta aceptas estos términos y las [normas contra el abuso y la e
 
 ## 4. Tu cuenta
 
+- Se crea con una cuenta de Google. Después puedes activar una passkey para entrar con tu huella u otro bloqueo del móvil.
 - Es personal: no puedes venderla, prestarla ni transferirla. Eres responsable de mantenerla segura.
 - Tu nombre de usuario no puede suplantar a nadie ni ser ofensivo.
 - Puedes eliminar tu cuenta cuando quieras desde los ajustes.
