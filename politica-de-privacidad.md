@@ -1,0 +1,74 @@
+# Política de privacidad de Furrix
+
+Última actualización: 30 de diciembre de 2026 · [English version](privacy-policy.md)
+
+Furrix es una red social gratuita para la comunidad furry. No tiene pagos, suscripciones ni anuncios. Esta política explica qué datos personales trata, para qué, durante cuánto tiempo y qué derechos tienes, según el Reglamento General de Protección de Datos (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD).
+
+## 1. Responsable
+
+- **Responsable del tratamiento:** Eric Sánchez Blanco (España)
+- **Contacto para privacidad:** [CORREO DE CONTACTO]
+
+## 2. Qué datos tratamos
+
+- **Cuenta:** tu email y tu contraseña, que se guarda transformada y no se puede leer. Si entras con Google, recibimos tu email, tu identificador de Google y, si Google los envía, tu nombre y tu foto. Nunca vemos tu contraseña de Google.
+- **Registro:** nombre visible, nombre de usuario y fecha de nacimiento. La fecha es privada y solo sirve para comprobar que eres mayor de 18 años.
+- **Perfil (opcional):** foto, biografía, fursonas y lo demás que quieras añadir.
+- **Actividad:** publicaciones, comentarios, me gusta, seguidores, mensajes, fotos y vídeos que envías, bloqueos y denuncias.
+- **Datos técnicos:** los necesarios para mantener tu sesión, registros del servidor (como la dirección IP y la fecha de acceso) y, si activas las notificaciones, un identificador para enviártelas.
+
+El email, el nombre de usuario y la fecha de nacimiento son necesarios para tener cuenta; sin ellos no podemos crearla. **No pedimos tu dirección, tu teléfono, tu ubicación ni datos de pago.** No usamos herramientas de seguimiento ni de analítica.
+
+Piensa bien si quieres contar en tu perfil o en tus publicaciones datos delicados, como tu salud o tu orientación sexual: los verán las personas que puedan ver ese contenido.
+
+## 3. Para qué los usamos y con qué base legal
+
+- **Crear tu cuenta y hacer funcionar la app:** ejecución del contrato que aceptas al registrarte (art. 6.1.b RGPD).
+- **Comprobar la edad, dar seguridad a la app, evitar abusos y atender denuncias:** interés legítimo en proteger a los usuarios y a los menores (art. 6.1.f) y obligaciones legales (art. 6.1.c).
+- **Enviarte notificaciones al móvil:** tu consentimiento (art. 6.1.a), que puedes retirar desactivándolas.
+- **Responder a tus solicitudes de derechos:** obligación legal (art. 6.1.c).
+
+No vendemos tus datos ni los usamos para publicidad. No tomamos decisiones automatizadas con efectos legales sobre ti.
+
+## 4. Quién puede ver tus datos
+
+- **Otros usuarios:** tu perfil y las publicaciones que compartas con ellos.
+- **Tus mensajes privados:** las personas de esa conversación. No tienen cifrado de extremo a extremo. El equipo de Furrix solo accede a ellos para revisar denuncias o si la ley lo exige.
+- **Nadie más ve** tu email ni tu fecha de nacimiento.
+- **Autoridades:** solo cuando la ley nos obligue.
+
+## 5. Proveedores
+
+Estas empresas tratan datos para que Furrix funcione:
+
+- **Supabase:** servidor, base de datos e inicio de sesión.
+- **Cloudflare:** almacenamiento de fotos y vídeos.
+- **Google:** inicio de sesión con Google y envío de notificaciones (Firebase Cloud Messaging).
+
+Algunas pueden tratar datos fuera de la Unión Europea. En ese caso se protegen con el Marco de Privacidad de Datos UE-EE. UU. o con las cláusulas contractuales tipo de la Comisión Europea. Puedes pedirnos más información sobre estas garantías.
+
+## 6. Cuánto tiempo los guardamos
+
+- **Tu cuenta y tu contenido:** mientras tengas la cuenta o hasta que los borres. Pueden quedar en copias de seguridad hasta 30 días más.
+- **Registros técnicos:** hasta 30 días.
+- **Denuncias y medidas de moderación:** hasta 1 año, o más si una autoridad lo exige.
+
+## 7. Eliminar tu cuenta
+
+Puedes eliminar tu cuenta de Furrix y sus datos desde los ajustes de la app. Si ya no la tienes instalada, escribe a **[CORREO DE CONTACTO]** desde el email de tu cuenta con el asunto «Eliminar cuenta». Se borra todo salvo lo indicado en el apartado 6.
+
+## 8. Tus derechos
+
+Puedes pedir el acceso, la rectificación, la supresión, la limitación o la portabilidad de tus datos, oponerte a su uso y retirar tu consentimiento escribiendo a **[CORREO DE CONTACTO]**. Responderemos en un plazo máximo de un mes. También puedes reclamar ante la [Agencia Española de Protección de Datos](https://www.aepd.es).
+
+## 9. Menores de edad
+
+Furrix es solo para mayores de 18 años. Si detectamos la cuenta de un menor, la cerraremos y borraremos sus datos. Si conoces algún caso, escríbenos.
+
+## 10. Seguridad
+
+Los datos viajan cifrados (HTTPS/TLS) y el acceso a la base de datos está limitado por usuario.
+
+## 11. Cambios
+
+Si cambiamos esta política de forma importante, te avisaremos en la app.
