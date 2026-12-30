@@ -70,7 +70,9 @@ We apply Regulation (EU) 2022/2065 (Digital Services Act).
 
 ## 10. The service
 
-Furrix is free, with no payments or ads. It is under development, so some features may change, fail or disappear.
+Furrix is currently free, with no payments or ads. It is under development, so some features may change, fail or disappear.
+
+**Optional paid subscriptions will be added later.** When they arrive, we will update these terms and show you the price and conditions before you pay. We will never charge you anything without your express agreement.
 
 ## 11. Liability
 
