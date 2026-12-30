@@ -17,9 +17,10 @@ Furrix is a free social network for the furry community. It has no payments, sub
 - **Sign-up:** display name, username and date of birth. The date is private and is only used to check that you are 18 or older.
 - **Profile (optional):** picture, bio, fursonas and anything else you want to add.
 - **Activity:** posts, comments, likes, followers, messages, photos and videos you send, blocks and reports.
+- **Location (optional):** only if you turn on "Nearby". We store an approximate position (rounded to about 1 km), never the exact one, and we don't collect it in the background.
 - **Technical data:** what is needed to keep you signed in, server logs (such as IP address and access date) and, if you turn on notifications, an identifier to send them to you.
 
-Your email, username and date of birth are required to have an account; without them we can't create it. **We don't ask for your address, phone number, location or payment details.** We don't use tracking or analytics tools.
+Your email, username and date of birth are required to have an account; without them we can't create it. **We don't ask for your address, phone number or payment details.** We don't use tracking or analytics tools.
 
 Think carefully before sharing sensitive details, such as your health or sexual orientation, on your profile or in posts: anyone who can see that content will see them.
 
@@ -27,6 +28,7 @@ Think carefully before sharing sensitive details, such as your health or sexual 
 
 - **Creating your account and running the app:** performance of the contract you accept when signing up (art. 6.1.b GDPR).
 - **Checking age, keeping the app secure, preventing abuse and handling reports:** legitimate interest in protecting users and minors (art. 6.1.f) and legal obligations (art. 6.1.c).
+- **Showing you people nearby and showing you to them:** your consent (art. 6.1.a) when you turn on "Nearby", which you can withdraw by turning it off.
 - **Sending phone notifications:** your consent (art. 6.1.a), which you can withdraw by turning them off.
 - **Answering your rights requests:** legal obligation (art. 6.1.c).
 
@@ -35,6 +37,7 @@ We don't sell your data or use it for advertising. We don't make automated decis
 ## 4. Who can see your data
 
 - **Other users:** your profile and the posts you share with them.
+- **Your location:** if you turn on "Nearby", other users see an approximate distance (for example, "less than 5 km away"). We never show your coordinates or your exact position.
 - **Your private messages:** only the people in that conversation. They are end-to-end encrypted, including photos, videos and audio: neither the Furrix team nor our providers can read them. We do know who you talk to and when, because it is needed to deliver the messages. If someone in the conversation reports a message, their app sends us a copy of that message so we can review it.
 - **Nobody else sees** your email or date of birth.
 - **Authorities:** only when the law requires us to.
@@ -52,6 +55,7 @@ Some may process data outside the European Union. In that case it is protected b
 ## 6. How long we keep it
 
 - **Your account and content:** for as long as you have the account or until you delete them. They may remain in backups for up to 30 more days.
+- **Your location:** for as long as "Nearby" is on. When you turn it off, it is deleted.
 - **Technical logs:** up to 30 days.
 - **Reports and moderation measures:** up to 1 year, or longer if an authority requires it.
 
