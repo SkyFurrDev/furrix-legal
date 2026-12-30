@@ -20,6 +20,7 @@ By creating an account you accept these terms and the [standards against child s
 
 ## 4. Your account
 
+- It is created with a Google account. You can then turn on a passkey to sign in with your fingerprint or another phone lock.
 - It is personal: you can't sell, lend or transfer it. You are responsible for keeping it secure.
 - Your username can't impersonate anyone or be offensive.
 - You can delete your account whenever you want from the settings.
