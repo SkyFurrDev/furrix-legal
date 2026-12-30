@@ -7,7 +7,7 @@ Furrix es una red social gratuita para la comunidad furry. No tiene pagos, suscr
 ## 1. Responsable
 
 - **Responsable del tratamiento:** Eric Sánchez Blanco (España)
-- **Contacto para privacidad:** [CORREO DE CONTACTO]
+- **Contacto para privacidad:** furrsoporte@proton.me
 
 ## 2. Qué datos tratamos
 
@@ -55,11 +55,11 @@ Algunas pueden tratar datos fuera de la Unión Europea. En ese caso se protegen 
 
 ## 7. Eliminar tu cuenta
 
-Puedes eliminar tu cuenta de Furrix y sus datos desde los ajustes de la app. Si ya no la tienes instalada, escribe a **[CORREO DE CONTACTO]** desde el email de tu cuenta con el asunto «Eliminar cuenta». Se borra todo salvo lo indicado en el apartado 6.
+Puedes eliminar tu cuenta de Furrix y sus datos desde los ajustes de la app. Si ya no la tienes instalada, escribe a **furrsoporte@proton.me** desde el email de tu cuenta con el asunto «Eliminar cuenta». Se borra todo salvo lo indicado en el apartado 6.
 
 ## 8. Tus derechos
 
-Puedes pedir el acceso, la rectificación, la supresión, la limitación o la portabilidad de tus datos, oponerte a su uso y retirar tu consentimiento escribiendo a **[CORREO DE CONTACTO]**. Responderemos en un plazo máximo de un mes. También puedes reclamar ante la [Agencia Española de Protección de Datos](https://www.aepd.es).
+Puedes pedir el acceso, la rectificación, la supresión, la limitación o la portabilidad de tus datos, oponerte a su uso y retirar tu consentimiento escribiendo a **furrsoporte@proton.me**. Responderemos en un plazo máximo de un mes. También puedes reclamar ante la [Agencia Española de Protección de Datos](https://www.aepd.es).
 
 ## 9. Menores de edad
 

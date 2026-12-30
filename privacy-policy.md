@@ -9,7 +9,7 @@ Furrix is a free social network for the furry community. It has no payments, sub
 ## 1. Controller
 
 - **Data controller:** Eric Sánchez Blanco (Spain)
-- **Privacy contact:** [CORREO DE CONTACTO]
+- **Privacy contact:** furrsoporte@proton.me
 
 ## 2. What data we process
 
@@ -57,11 +57,11 @@ Some may process data outside the European Union. In that case it is protected b
 
 ## 7. Deleting your account
 
-You can delete your Furrix account and its data from the app settings. If you no longer have it installed, write to **[CORREO DE CONTACTO]** from your account's email with the subject "Delete account". Everything is deleted except as stated in section 6.
+You can delete your Furrix account and its data from the app settings. If you no longer have it installed, write to **furrsoporte@proton.me** from your account's email with the subject "Delete account". Everything is deleted except as stated in section 6.
 
 ## 8. Your rights
 
-You can ask for access, rectification, erasure, restriction or portability of your data, object to its use and withdraw your consent by writing to **[CORREO DE CONTACTO]**. We will reply within one month. You can also complain to the [Spanish Data Protection Agency](https://www.aepd.es) or to your country's authority.
+You can ask for access, rectification, erasure, restriction or portability of your data, object to its use and withdraw your consent by writing to **furrsoporte@proton.me**. We will reply within one month. You can also complain to the [Spanish Data Protection Agency](https://www.aepd.es) or to your country's authority.
 
 ## 9. Minors
 
