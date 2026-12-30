@@ -11,7 +11,8 @@ Furrix es una red social gratuita para la comunidad furry. No tiene pagos, suscr
 
 ## 2. Qué datos tratamos
 
-- **Cuenta:** tu email y tu contraseña, que se guarda transformada y no se puede leer. Si entras con Google, recibimos tu email, tu identificador de Google y, si Google los envía, tu nombre y tu foto. Nunca vemos tu contraseña de Google.
+- **Cuenta:** al entrar con Google recibimos tu email, tu identificador de Google y, si Google los envía, tu nombre y tu foto. Nunca vemos tu contraseña de Google, y Furrix no usa contraseñas propias.
+- **Passkey (opcional):** si la activas para entrar con tu huella u otro bloqueo del móvil, guardamos solo su clave pública y los datos técnicos para reconocerla. **Tu huella nunca sale de tu móvil** y no la recibimos.
 - **Registro:** nombre visible, nombre de usuario y fecha de nacimiento. La fecha es privada y solo sirve para comprobar que eres mayor de 18 años.
 - **Perfil (opcional):** foto, biografía, fursonas y lo demás que quieras añadir.
 - **Datos sensibles (opcionales):** orientación sexual, estado sentimental, si buscas pareja e información +18 (si estás abierto/a a contactos sexuales y tus kinks). La orientación y la vida sexual son **categorías especiales de datos** (art. 9 RGPD). Solo los tratamos si tú los añades, por defecto **solo los ves tú** y puedes borrarlos cuando quieras.
