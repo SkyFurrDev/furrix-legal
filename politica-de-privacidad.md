@@ -14,17 +14,19 @@ Furrix es una red social gratuita para la comunidad furry. No tiene pagos, suscr
 - **Cuenta:** tu email y tu contraseña, que se guarda transformada y no se puede leer. Si entras con Google, recibimos tu email, tu identificador de Google y, si Google los envía, tu nombre y tu foto. Nunca vemos tu contraseña de Google.
 - **Registro:** nombre visible, nombre de usuario y fecha de nacimiento. La fecha es privada y solo sirve para comprobar que eres mayor de 18 años.
 - **Perfil (opcional):** foto, biografía, fursonas y lo demás que quieras añadir.
+- **Datos sensibles (opcionales):** orientación sexual, estado sentimental, si buscas pareja e información +18 (si estás abierto/a a contactos sexuales y tus kinks). La orientación y la vida sexual son **categorías especiales de datos** (art. 9 RGPD). Solo los tratamos si tú los añades, por defecto **solo los ves tú** y puedes borrarlos cuando quieras.
 - **Actividad:** publicaciones, comentarios, me gusta, seguidores, mensajes, fotos y vídeos que envías, bloqueos y denuncias.
 - **Ubicación (opcional):** solo si activas «Cerca». Guardamos una posición aproximada (redondeada a 1 km, más o menos), nunca la exacta, y no la recogemos en segundo plano.
 - **Datos técnicos:** los necesarios para mantener tu sesión, registros del servidor (como la dirección IP y la fecha de acceso) y, si activas las notificaciones, un identificador para enviártelas.
 
 El email, el nombre de usuario y la fecha de nacimiento son necesarios para tener cuenta; sin ellos no podemos crearla. **No pedimos tu dirección, tu teléfono ni datos de pago.** No usamos herramientas de seguimiento ni de analítica.
 
-Piensa bien si quieres contar en tu perfil o en tus publicaciones datos delicados, como tu salud o tu orientación sexual: los verán las personas que puedan ver ese contenido.
+Si cuentas datos delicados o subes fotos íntimas en tus publicaciones, los verán las personas que puedan ver ese contenido.
 
 ## 3. Para qué los usamos y con qué base legal
 
 - **Crear tu cuenta y hacer funcionar la app:** ejecución del contrato que aceptas al registrarte (art. 6.1.b RGPD).
+- **Datos sensibles:** tu consentimiento explícito al añadirlos (art. 9.2.a). Puedes retirarlo borrando el dato.
 - **Comprobar la edad, dar seguridad a la app, evitar abusos y atender denuncias:** interés legítimo en proteger a los usuarios y a los menores (art. 6.1.f) y obligaciones legales (art. 6.1.c).
 - **Mostrarte personas cerca y que ellas te vean a ti:** tu consentimiento (art. 6.1.a) al activar «Cerca», que puedes retirar desactivándola.
 - **Enviarte notificaciones al móvil:** tu consentimiento (art. 6.1.a), que puedes retirar desactivándolas.
@@ -35,6 +37,8 @@ No vendemos tus datos ni los usamos para publicidad. No tomamos decisiones autom
 ## 4. Quién puede ver tus datos
 
 - **Otros usuarios:** tu perfil y las publicaciones que compartas con ellos.
+- **Tus datos sensibles:** solo quien tú elijas. La información +18 solo la pueden ver adultos que hayan activado el contenido sensible.
+- **Contenido sensible:** los desnudos y demás contenido +18 están ocultos por defecto. Solo los ve quien activa ese contenido en los ajustes.
 - **Tu ubicación:** si activas «Cerca», otros usuarios ven una distancia aproximada (por ejemplo, «a menos de 5 km»). Nunca mostramos tus coordenadas ni tu posición exacta.
 - **Tus mensajes privados:** solo las personas de esa conversación. Van cifrados de extremo a extremo, también las fotos, los vídeos y los audios: ni el equipo de Furrix ni nuestros proveedores pueden leerlos. Sí sabemos con quién hablas y cuándo, porque hace falta para entregar los mensajes. Si alguien de la conversación denuncia un mensaje, su app nos envía una copia de ese mensaje para revisarlo.
 - **Nadie más ve** tu email ni tu fecha de nacimiento.
