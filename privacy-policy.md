@@ -16,17 +16,19 @@ Furrix is a free social network for the furry community. It has no payments, sub
 - **Account:** your email and your password, which is stored transformed and can't be read. If you sign in with Google, we receive your email, your Google identifier and, if Google sends them, your name and photo. We never see your Google password.
 - **Sign-up:** display name, username and date of birth. The date is private and is only used to check that you are 18 or older.
 - **Profile (optional):** picture, bio, fursonas and anything else you want to add.
+- **Sensitive data (optional):** sexual orientation, relationship status, whether you're looking for a partner and 18+ information (whether you're open to sexual contact and your kinks). Sexual orientation and sex life are **special categories of data** (art. 9 GDPR). We only process them if you add them, by default **only you can see them** and you can delete them whenever you want.
 - **Activity:** posts, comments, likes, followers, messages, photos and videos you send, blocks and reports.
 - **Location (optional):** only if you turn on "Nearby". We store an approximate position (rounded to about 1 km), never the exact one, and we don't collect it in the background.
 - **Technical data:** what is needed to keep you signed in, server logs (such as IP address and access date) and, if you turn on notifications, an identifier to send them to you.
 
 Your email, username and date of birth are required to have an account; without them we can't create it. **We don't ask for your address, phone number or payment details.** We don't use tracking or analytics tools.
 
-Think carefully before sharing sensitive details, such as your health or sexual orientation, on your profile or in posts: anyone who can see that content will see them.
+If you share sensitive details or intimate photos in your posts, anyone who can see that content will see them.
 
 ## 3. What we use it for and on what legal basis
 
 - **Creating your account and running the app:** performance of the contract you accept when signing up (art. 6.1.b GDPR).
+- **Sensitive data:** your explicit consent when you add it (art. 9.2.a). You can withdraw it by deleting the data.
 - **Checking age, keeping the app secure, preventing abuse and handling reports:** legitimate interest in protecting users and minors (art. 6.1.f) and legal obligations (art. 6.1.c).
 - **Showing you people nearby and showing you to them:** your consent (art. 6.1.a) when you turn on "Nearby", which you can withdraw by turning it off.
 - **Sending phone notifications:** your consent (art. 6.1.a), which you can withdraw by turning them off.
@@ -37,6 +39,8 @@ We don't sell your data or use it for advertising. We don't make automated decis
 ## 4. Who can see your data
 
 - **Other users:** your profile and the posts you share with them.
+- **Your sensitive data:** only the people you choose. 18+ information can only be seen by adults who have turned on sensitive content.
+- **Sensitive content:** nudity and other 18+ content is hidden by default. Only people who turn that content on in settings can see it.
 - **Your location:** if you turn on "Nearby", other users see an approximate distance (for example, "less than 5 km away"). We never show your coordinates or your exact position.
 - **Your private messages:** only the people in that conversation. They are end-to-end encrypted, including photos, videos and audio: neither the Furrix team nor our providers can read them. We do know who you talk to and when, because it is needed to deliver the messages. If someone in the conversation reports a message, their app sends us a copy of that message so we can review it.
 - **Nobody else sees** your email or date of birth.
