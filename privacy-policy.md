@@ -35,7 +35,7 @@ We don't sell your data or use it for advertising. We don't make automated decis
 ## 4. Who can see your data
 
 - **Other users:** your profile and the posts you share with them.
-- **Your private messages:** the people in that conversation. They are not end-to-end encrypted. The Furrix team only accesses them to review reports or when the law requires it.
+- **Your private messages:** only the people in that conversation. They are end-to-end encrypted, including photos, videos and audio: neither the Furrix team nor our providers can read them. We do know who you talk to and when, because it is needed to deliver the messages. If someone in the conversation reports a message, their app sends us a copy of that message so we can review it.
 - **Nobody else sees** your email or date of birth.
 - **Authorities:** only when the law requires us to.
 
@@ -69,7 +69,9 @@ Furrix is only for people aged 18 and over. If we detect a minor's account, we w
 
 ## 10. Security
 
-Data is encrypted in transit (HTTPS/TLS) and database access is restricted per user.
+- **Private messages:** end-to-end encrypted. They are encrypted on your phone and only open on the phones of the people in the conversation.
+- **The rest of your data** (account, profile and posts): encrypted in transit (HTTPS/TLS) and encrypted on our servers. This is not end-to-end encryption, because the server needs to use the data to show your profile and posts.
+- **Access:** the database limits what each user can see.
 
 ## 11. Changes
 

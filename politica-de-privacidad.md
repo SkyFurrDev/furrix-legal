@@ -33,7 +33,7 @@ No vendemos tus datos ni los usamos para publicidad. No tomamos decisiones autom
 ## 4. Quién puede ver tus datos
 
 - **Otros usuarios:** tu perfil y las publicaciones que compartas con ellos.
-- **Tus mensajes privados:** las personas de esa conversación. No tienen cifrado de extremo a extremo. El equipo de Furrix solo accede a ellos para revisar denuncias o si la ley lo exige.
+- **Tus mensajes privados:** solo las personas de esa conversación. Van cifrados de extremo a extremo, también las fotos, los vídeos y los audios: ni el equipo de Furrix ni nuestros proveedores pueden leerlos. Sí sabemos con quién hablas y cuándo, porque hace falta para entregar los mensajes. Si alguien de la conversación denuncia un mensaje, su app nos envía una copia de ese mensaje para revisarlo.
 - **Nadie más ve** tu email ni tu fecha de nacimiento.
 - **Autoridades:** solo cuando la ley nos obligue.
 
@@ -67,7 +67,9 @@ Furrix es solo para mayores de 18 años. Si detectamos la cuenta de un menor, la
 
 ## 10. Seguridad
 
-Los datos viajan cifrados (HTTPS/TLS) y el acceso a la base de datos está limitado por usuario.
+- **Mensajes privados:** cifrados de extremo a extremo. Se cifran en tu móvil y solo se abren en los de las personas de la conversación.
+- **Resto de tus datos** (cuenta, perfil y publicaciones): cifrados al viajar (HTTPS/TLS) y cifrados en nuestros servidores. No es cifrado de extremo a extremo, porque el servidor necesita usarlos para mostrar tu perfil y tus publicaciones.
+- **Acceso:** la base de datos limita lo que puede ver cada usuario.
 
 ## 11. Cambios
 
