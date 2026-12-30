@@ -68,7 +68,9 @@ Aplicamos el Reglamento (UE) 2022/2065 de Servicios Digitales.
 
 ## 10. El servicio
 
-Furrix es gratuito, sin pagos ni anuncios. Está en desarrollo, así que algunas funciones pueden cambiar, fallar o desaparecer.
+Ahora mismo Furrix es gratuito, sin pagos ni anuncios. Está en desarrollo, así que algunas funciones pueden cambiar, fallar o desaparecer.
+
+**Más adelante habrá suscripciones de pago opcionales.** Cuando lleguen, actualizaremos estos términos y te mostraremos el precio y las condiciones antes de pagar. Nunca te cobraremos nada sin que lo aceptes expresamente.
 
 ## 11. Responsabilidad
 
