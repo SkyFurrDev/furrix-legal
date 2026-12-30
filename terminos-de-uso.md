@@ -1,0 +1,84 @@
+# Términos de uso de Furrix
+
+Última actualización: 30 de diciembre de 2026 · [English version](terms-of-use.md)
+
+## 1. Quién ofrece Furrix
+
+Furrix es una red social gratuita para la comunidad furry. La ofrece **Eric Sánchez Blanco**, persona física residente en España. Contacto: **furrsoporte@proton.me**.
+
+## 2. Aceptación
+
+Al crear una cuenta aceptas estos términos y las [normas contra el abuso y la explotación sexual infantil](seguridad-infantil.md), y confirmas que has leído la [política de privacidad](politica-de-privacidad.md). Si no estás de acuerdo, no crees una cuenta.
+
+## 3. Solo para mayores de 18 años
+
+- Necesitas tener 18 años o más e indicar tu fecha de nacimiento real.
+- Si sabemos o sospechamos razonablemente que una cuenta es de un menor, la suspenderemos y la eliminaremos.
+- Si crees que un menor usa Furrix, denuncia su perfil o escríbenos.
+
+## 4. Tu cuenta
+
+- Es personal: no puedes venderla, prestarla ni transferirla. Eres responsable de mantenerla segura.
+- Tu nombre de usuario no puede suplantar a nadie ni ser ofensivo.
+- Puedes eliminar tu cuenta cuando quieras desde los ajustes.
+
+## 5. Qué está prohibido
+
+- **Cualquier contenido que sexualice a menores**, sea real, dibujado, hecho con IA o ficticio, incluidas fursonas o personajes presentados como menores. Tolerancia cero.
+- Acosar, amenazar, humillar o perseguir a otras personas, o esquivar un bloqueo con otra cuenta.
+- El odio o la discriminación por origen, religión, género, orientación sexual, discapacidad u otras características personales.
+- Publicar o enviar imágenes íntimas de alguien sin su permiso, o contenido sexual a quien no lo quiere.
+- Ofrecer o pedir servicios sexuales, citas o contenido sexual a cambio de dinero, regalos o favores.
+- Mostrar violencia gráfica real, promover la autolesión o animar a cometer delitos.
+- Hacerse pasar por otra persona, artista o marca.
+- Publicar datos personales de otros sin su permiso, como su dirección, su teléfono, su ubicación o quién está detrás de una fursona.
+- Publicar arte o contenido ajeno sin permiso, o presentar como propio lo que no lo es. El contenido hecho con IA debe indicarlo.
+- El spam, las estafas y las cuentas automáticas.
+- Entrar en cuentas ajenas o dañar el funcionamiento de Furrix.
+- Cualquier uso contrario a la ley.
+
+## 6. Contenido sensible (+18)
+
+- Está oculto por defecto. Solo lo ve quien lo activa en los ajustes.
+- Debes marcar siempre como sensible cualquier desnudo o contenido sexual, y no usarlo en tu foto de perfil, portada, nombre ni biografía.
+- Todas las personas que aparezcan deben ser mayores de edad y haber dado su permiso.
+- La pornografía no es el objetivo de Furrix. Podemos retirar contenido o cuentas dedicadas principalmente a ella.
+
+## 7. Tu contenido
+
+- Lo que publicas sigue siendo tuyo.
+- Nos das permiso gratuito, no exclusivo y mundial para alojarlo, copiarlo, mostrarlo y adaptar su formato, solo para que Furrix funcione. Termina cuando borras el contenido o tu cuenta, salvo las copias de seguridad temporales.
+- Eres responsable de tener los derechos de lo que publicas.
+- Si alguien ha publicado una obra tuya sin permiso, denúncialo o escríbenos indicando quién eres, qué obra es y dónde está.
+
+## 8. Denuncias y moderación
+
+- Puedes denunciar y bloquear contenido y usuarios desde la app, o escribirnos. No decimos a la persona denunciada quién la denunció.
+- Los mensajes privados van cifrados de extremo a extremo, así que solo podemos revisar los que denuncie alguien de la conversación.
+- Si se incumplen las normas podemos retirar contenido, avisar, suspender la cuenta o cerrarla para siempre.
+- Te explicaremos el motivo, salvo que la ley lo impida, y podrás reclamar escribiéndonos. Una persona revisará la decisión.
+- Las denuncias falsas hechas para molestar también incumplen estos términos.
+
+Aplicamos el Reglamento (UE) 2022/2065 de Servicios Digitales.
+
+## 9. Conocer gente
+
+«Cerca» es opcional y nunca muestra tu posición exacta. No comprobamos la identidad ni los antecedentes de los usuarios. Si quedas con alguien, hazlo en un sitio público y avisa a una persona de confianza. En una emergencia, llama al **112**.
+
+## 10. El servicio
+
+Furrix es gratuito, sin pagos ni anuncios. Está en desarrollo, así que algunas funciones pueden cambiar, fallar o desaparecer.
+
+## 11. Responsabilidad
+
+- Cada persona es responsable de lo que publica. No revisamos todo antes de que se publique, pero actuaremos con rapidez cuando conozcamos contenido ilegal.
+- No respondemos del mal uso que otras personas hagan de la app ni de interrupciones ajenas a nosotros.
+- Nada de esto limita los derechos que la ley te reconoce como consumidor.
+
+## 12. Cambios
+
+Si cambiamos estos términos de forma importante, te avisaremos en la app y te pediremos que los aceptes. Si no estás de acuerdo, puedes eliminar tu cuenta.
+
+## 13. Ley aplicable
+
+Se aplica la ley española. Si eres consumidor, puedes acudir a los tribunales de tu domicilio.
