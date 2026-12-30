@@ -15,9 +15,10 @@ Furrix es una red social gratuita para la comunidad furry. No tiene pagos, suscr
 - **Registro:** nombre visible, nombre de usuario y fecha de nacimiento. La fecha es privada y solo sirve para comprobar que eres mayor de 18 años.
 - **Perfil (opcional):** foto, biografía, fursonas y lo demás que quieras añadir.
 - **Actividad:** publicaciones, comentarios, me gusta, seguidores, mensajes, fotos y vídeos que envías, bloqueos y denuncias.
+- **Ubicación (opcional):** solo si activas «Cerca». Guardamos una posición aproximada (redondeada a 1 km, más o menos), nunca la exacta, y no la recogemos en segundo plano.
 - **Datos técnicos:** los necesarios para mantener tu sesión, registros del servidor (como la dirección IP y la fecha de acceso) y, si activas las notificaciones, un identificador para enviártelas.
 
-El email, el nombre de usuario y la fecha de nacimiento son necesarios para tener cuenta; sin ellos no podemos crearla. **No pedimos tu dirección, tu teléfono, tu ubicación ni datos de pago.** No usamos herramientas de seguimiento ni de analítica.
+El email, el nombre de usuario y la fecha de nacimiento son necesarios para tener cuenta; sin ellos no podemos crearla. **No pedimos tu dirección, tu teléfono ni datos de pago.** No usamos herramientas de seguimiento ni de analítica.
 
 Piensa bien si quieres contar en tu perfil o en tus publicaciones datos delicados, como tu salud o tu orientación sexual: los verán las personas que puedan ver ese contenido.
 
@@ -25,6 +26,7 @@ Piensa bien si quieres contar en tu perfil o en tus publicaciones datos delicado
 
 - **Crear tu cuenta y hacer funcionar la app:** ejecución del contrato que aceptas al registrarte (art. 6.1.b RGPD).
 - **Comprobar la edad, dar seguridad a la app, evitar abusos y atender denuncias:** interés legítimo en proteger a los usuarios y a los menores (art. 6.1.f) y obligaciones legales (art. 6.1.c).
+- **Mostrarte personas cerca y que ellas te vean a ti:** tu consentimiento (art. 6.1.a) al activar «Cerca», que puedes retirar desactivándola.
 - **Enviarte notificaciones al móvil:** tu consentimiento (art. 6.1.a), que puedes retirar desactivándolas.
 - **Responder a tus solicitudes de derechos:** obligación legal (art. 6.1.c).
 
@@ -33,6 +35,7 @@ No vendemos tus datos ni los usamos para publicidad. No tomamos decisiones autom
 ## 4. Quién puede ver tus datos
 
 - **Otros usuarios:** tu perfil y las publicaciones que compartas con ellos.
+- **Tu ubicación:** si activas «Cerca», otros usuarios ven una distancia aproximada (por ejemplo, «a menos de 5 km»). Nunca mostramos tus coordenadas ni tu posición exacta.
 - **Tus mensajes privados:** solo las personas de esa conversación. Van cifrados de extremo a extremo, también las fotos, los vídeos y los audios: ni el equipo de Furrix ni nuestros proveedores pueden leerlos. Sí sabemos con quién hablas y cuándo, porque hace falta para entregar los mensajes. Si alguien de la conversación denuncia un mensaje, su app nos envía una copia de ese mensaje para revisarlo.
 - **Nadie más ve** tu email ni tu fecha de nacimiento.
 - **Autoridades:** solo cuando la ley nos obligue.
@@ -50,6 +53,7 @@ Algunas pueden tratar datos fuera de la Unión Europea. En ese caso se protegen 
 ## 6. Cuánto tiempo los guardamos
 
 - **Tu cuenta y tu contenido:** mientras tengas la cuenta o hasta que los borres. Pueden quedar en copias de seguridad hasta 30 días más.
+- **Tu ubicación:** mientras tengas «Cerca» activada. Al desactivarla, se borra.
 - **Registros técnicos:** hasta 30 días.
 - **Denuncias y medidas de moderación:** hasta 1 año, o más si una autoridad lo exige.
 
