@@ -1,8 +1,8 @@
 # Normas de Furrix contra el abuso y la explotación sexual infantil
 
-Última actualización: 30 de diciembre de 2026 · [English version](child-safety.md)
+Última actualización: 1 de enero de 2027 · [English version](child-safety.md)
 
-**Furrix tiene tolerancia cero con el abuso y la explotación sexual infantil (CSAE, por sus siglas en inglés).** Furrix es solo para mayores de 18 años, y estas normas se aplican a todo: perfiles, publicaciones, comentarios, fotos, vídeos y mensajes privados.
+**Furrix tiene tolerancia cero con el abuso y la explotación sexual infantil (CSAE, por sus siglas en inglés).** Furrix es solo para mayores de 18 años, y estas normas se aplican a todo: perfiles, publicaciones, historias, comentarios, grupos, eventos, stands y mensajes privados.
 
 ## Qué está prohibido
 
@@ -14,8 +14,9 @@
 
 ## Cómo denunciarlo
 
-- **En la app:** usa la opción de denunciar del perfil, la publicación o el mensaje. Al denunciar un mensaje privado, nos llega una copia de ese mensaje.
-- **Por correo:** escribe a **furrsoporte@proton.me** con el asunto «Seguridad infantil» e indica el usuario o el enlace. **No adjuntes las imágenes ni las reenvíes a nadie.**
+- **En la app:** usa la opción de denunciar del perfil, la publicación, la historia, el comentario o el evento, y elige «Seguridad infantil».
+- **Si ocurre en un chat:** denuncia el perfil de esa persona y cuéntanos qué ha pasado. Los chats van cifrados y no podemos leerlos.
+- **Por correo:** escribe a **furrsoporte@proton.me** con el asunto «Seguridad infantil» e indica el usuario o el enlace. **No adjuntes imágenes de abuso ni las reenvíes a nadie, tampoco en la denuncia de la app.**
 - **En España:** también puedes avisar de forma anónima en la [línea de denuncia de INCIBE](https://www.incibe.es/menores/hotline) y denunciar ante la Policía Nacional o la Guardia Civil.
 - **Si un menor está en peligro ahora mismo, llama al 112.**
 
